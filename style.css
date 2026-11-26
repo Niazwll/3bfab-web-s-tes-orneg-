@@ -1,0 +1,591 @@
+#ana-gorsel .slayt-1 { 
+  background-image: url("resimler/slayt-1.jpg") !important; 
+} 
+
+#ana-gorsel .slayt-2 { 
+  background-image: url("resimler/slayt-2.jpg") !important; 
+} 
+
+#rakamlarimiz { 
+  background-image: url("resimler/rakamlarımız.jpg") !important; 
+}
+
+
+#ana-gorsel .slayt-2::before { 
+  background-color: rgba(0, 0, 0, 0.45) !important;  /*beyazperdeiptal*/
+} 
+
+
+#ana-gorsel .slayt-2 .ana-gorsel-yazi h1, 
+#ana-gorsel .slayt-2 .ana-gorsel-yazi h4 { 
+  color: #ffffff !important; /*beyazsabıt*/
+}
+
+#rakamlarimiz {
+    background-image: url(image_1e3638d9.jpg);
+}
+ 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #555555;
+}
+ 
+a {
+    text-decoration: none;
+}
+ 
+img {
+    max-width: 100%;
+}
+ 
+h1, h2, h3, h4 {
+    color: #222222;
+    margin-bottom: 15px;
+}
+ 
+p {
+    margin-bottom: 15px;
+}
+ 
+.vurgu {
+    font-size: 18px;
+    font-weight: 300;
+}
+ 
+.kapsayici {
+    width: 1100px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+ 
+section {
+    padding: 80px 0;
+}
+ 
+.gri {
+    background-color: #f5f5f5;
+}
+ 
+.bolum-baslik {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+ 
+
+.bolum-baslik::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 2px;
+    background-color: #dddddd;
+    margin: 15px auto 0;
+}
+
+.dugme {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase; /*buyukharfecevır*/
+}
+ 
+.dugme-acik {
+    background-color: #ffffff;
+    color: #222222;
+    border: 1px solid #dddddd;
+}
+ 
+.dugme-koyu {
+    background-color: #222222;
+    color: #ffffff;
+}
+ 
+.dugme-cerceve {
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 30px;
+}
+ 
+
+header {
+   
+    position: absolute; /*senozgursunıstedıgınyerdedurabılırsın*/
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;/* gorunsunaltta kalmasın ustte*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /*hızalamasolasagayaslama*/
+    padding: 15px 40px;
+    background-color: transparent;
+}
+ 
+.logo img {
+    height: 45px;
+}
+ 
+nav ul {
+    list-style: none;
+    display: flex;
+}
+ 
+nav li {
+    margin-left: 25px;
+}
+ 
+nav a {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+ 
+nav a:hover {
+    color: #cccccc;
+}
+ 
+#ana-gorsel {
+    height: 100vh;
+    position: relative;/*bunu asagıdakırahatharaketetsındıekoyduk*/
+    padding: 0;
+}
+ 
+.slayt {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+ 
+.slayt.aktif {
+    display: flex;
+}
+ 
+
+.slayt::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.45);
+}
+ 
+.slayt-2::before {
+    background-color: rgba(255, 255, 255, 0.45);
+}
+ 
+.ana-gorsel-yazi {
+    position: relative;
+    padding: 0 20px;
+}
+ 
+.ana-gorsel-yazi h1 {
+    color: #ffffff;
+    font-size: 56px;
+}
+ 
+.ana-gorsel-yazi h4 {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+ 
+
+.slayt-2 .ana-gorsel-yazi h1,
+.slayt-2 .ana-gorsel-yazi h4 {
+    color: #222222;
+}
+ 
+
+.ok {
+    position: absolute;
+    top: 50%;
+    z-index: 5;
+    background-color: rgba(0, 0, 0, 0.4);
+    color: #ffffff;
+    border: none;
+    font-size: 24px;
+    padding: 12px 18px;
+    cursor: pointer;
+}
+ 
+.ok:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+ 
+.ok-sol {
+    left: 15px;
+}
+ 
+.ok-sag {
+    right: 15px;
+}
+ 
+
+.iki-sutun {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+ 
+.sutun {
+    flex: 1;
+}
+ 
+
+.kartlar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.kart {
+  flex: 1;
+  min-width: 280px;
+  background-color: #ffffff;
+  text-align: center;
+  padding-bottom: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.kart img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+
+.kart h3, .kart p {
+  padding: 0 20px;
+  margin-bottom: 15px;
+}
+
+
+.kart .dugme {
+  width: 80%;
+  margin-top: auto;
+}
+
+ 
+
+#rakamlarimiz {
+    background-color: #3c3c46;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: #ffffff;
+    padding: 100px 0;
+}
+ 
+#rakamlarimiz::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+ 
+#rakamlarimiz .kapsayici {
+    position: relative;
+}
+ 
+#rakamlarimiz h2 {
+    color: #ffffff;
+    font-size: 32px;
+}
+ 
+.sayilar {
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+}
+ 
+.sayi-kutu {
+    width: 50%;
+    padding: 15px;
+}
+ 
+.buyuk-sayi {
+    display: block;
+    font-size: 44px;
+    font-weight: bold;
+}
+ 
+
+.video-kutu {
+    text-align: center;
+}
+ 
+.video-kutu iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+}
+ 
+
+.ozellik {
+    width: calc((100% - 60px) / 3);
+    display: flex;
+    gap: 20px;
+    text-align: left;
+    margin-bottom: 30px;
+}
+ 
+.ikon {
+    width: 70px;
+    height: 70px;
+    flex-shrink: 0;/*kuculme ezılme*/
+    border: 4px solid #222222;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    color: #222222;
+}
+ 
+.ozellik h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+ 
+
+#iletisim {
+    text-align: center;
+}
+ 
+.iletisim-liste {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 40px;
+    text-align: left;
+}
+ 
+.iletisim-kutu {
+    width: 48%;
+    border: 1px solid #222222;
+    border-radius: 6px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+ 
+address {
+    font-style: normal;
+    margin-bottom: 10px;
+}
+ 
+.iletisim-kutu ul {
+    list-style: none;
+}
+ 
+.iletisim-kutu li {
+    margin-bottom: 8px;
+}
+ 
+.iletisim-kutu li a {
+    color: #0a7a5a;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #222222;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 25px 0;
+}
+ 
+footer p {
+    margin-bottom: 0;
+}
+
+.dil-dropdown {
+  position: relative; /* Menüyü ikonun altına hizalamak için */
+}
+
+.dil-kutusu {
+  display: flex;
+  align-items: center;
+  padding: 5px;
+}
+
+.dil-kutusu i {
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.dil-acilir-menu {
+  display: none; /* Varsayılan olarak gizle */
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%); /* Tam ortala */
+  background-color: #222222; /* Koyu arka plan */
+  border: 1px solid #444444;
+  border-radius: 4px;
+  list-style: none;
+  padding: 5px 0;
+  min-width: 50px;
+  z-index: 100;
+}
+
+.dil-acilir-menu li {
+  margin: 0 !important; /* Dış boşlukları sıfırla */
+  text-align: center;
+}
+
+.dil-acilir-menu li a {
+  display: block;
+  padding: 8px 12px;
+  color: #ffffff !important;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.dil-acilir-menu li a:hover {
+  background-color: #333333;
+  color: #cccccc !important;
+}
+
+.dil-dropdown:hover .dil-acilir-menu {
+  display: block;
+}
+.yukari-cik-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  background-color: #222222; /* Koyu tema renklerinizle uyumlu */
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  border-radius: 50%; /* Tam yuvarlak yapar */
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 999; /* Sayfadaki her şeyin en üstünde dursun diye */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: all 0.4s ease-in-out;
+}
+
+
+.yukari-cik-btn:hover {
+  background-color: #0a7a5a; /* Sitenizdeki yeşil vurgu rengi */
+  transform: translateY(0) scale(1.1); /* Hafifçe büyüsün */
+}
+
+.yukari-cik-btn.goster {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+/* ---------- Ortak (masaüstü) ---------- */
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.dil-dropdown { order: 3; margin-left: 25px; }
+.logo { order: 1; }
+nav { order: 2; margin-left: auto; }
+
+.dil-kod {
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: bold;
+    margin-left: 1px;
+    align-self: flex-start;
+}
+
+/* Mobilde tıklayınca açılması için */
+.dil-dropdown.acik .dil-acilir-menu { display: block; }
+
+/* ---------- Mobil ---------- */
+@media (max-width: 800px) {
+       header {
+        position: absolute;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 12px 20px;
+        background-color: transparent;
+    }
+
+    .dil-dropdown { order: 1; margin-left: 0; }
+    .logo { order: 2; }
+    .menu-btn { order: 3; display: block; }
+
+    .logo img { height: 38px; }
+    .dil-kutusu i { font-size: 22px; }
+
+       nav {
+        order: 4;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        margin-left: 0;
+        background-color: rgba(0, 0, 0, 0.75);
+        display: none;
+    }
+    nav.acik { display: block; }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 0;
+        padding: 10px 0 20px;
+    }
+    nav li { margin: 0; width: 100%; text-align: center; }
+        nav li a {
+        display: block;
+        padding: 14px 0;
+        font-size: 15px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .ana-gorsel-yazi h1 { font-size: 34px; }
+    .iki-sutun { flex-direction: column; }
+    .iletisim-kutu { width: 100%; }
+    .ozellik { width: 100%; }
+}
